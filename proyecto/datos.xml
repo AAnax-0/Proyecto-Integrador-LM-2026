@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Regiones de Runaterra en las que se organiza mi guía del lore de League of Legends: tipo de región, gobierno, rasgo principal y campeones destacados. -->
+<guia propietario="AAnax-0">
+  <region id="R01">
+    <nombre>Demacia</nombre>
+    <tipo>Reino</tipo>
+    <gobierno>Monarquía</gobierno>
+    <rasgo>Reino orgulloso que desconfía de la magia y la persigue, protegido por la petricita.</rasgo>
+    <campeones>
+      <campeon>Garen</campeon>
+      <campeon>Lux</campeon>
+      <campeon>Jarvan IV</campeon>
+    </campeones>
+    <destacada/>
+  </region>
+  <region id="R02">
+    <nombre>Noxus</nombre>
+    <tipo>Imperio</tipo>
+    <gobierno>Gran general</gobierno>
+    <rasgo>Imperio expansionista que valora la fuerza por encima del origen de cada persona.</rasgo>
+    <campeones>
+      <campeon>Darius</campeon>
+      <campeon>Swain</campeon>
+      <campeon>Katarina</campeon>
+    </campeones>
+  </region>
+  <region id="R03">
+    <nombre>Jonia</nombre>
+    <tipo>Archipiélago</tipo>
+    <gobierno>Provincias independientes</gobierno>
+    <rasgo>Tierra de magia espiritual y equilibrio, marcada por la invasión noxiana.</rasgo>
+    <campeones>
+      <campeon>Irelia</campeon>
+      <campeon>Yasuo</campeon>
+      <campeon>Ahri</campeon>
+    </campeones>
+  </region>
+  <region id="R04">
+    <nombre>Freljord</nombre>
+    <tipo>Tierras heladas</tipo>
+    <gobierno>Tribus enfrentadas</gobierno>
+    <rasgo>Región helada dividida entre tribus que luchan por el control del norte.</rasgo>
+    <campeones>
+      <campeon>Ashe</campeon>
+      <campeon>Sejuani</campeon>
+      <campeon>Lissandra</campeon>
+    </campeones>
+  </region>
+  <region id="R05">
+    <nombre>Piltover</nombre>
+    <tipo>Ciudad-estado</tipo>
+    <gobierno>Consejo de clanes</gobierno>
+    <rasgo>Ciudad del progreso, rica gracias al comercio y a la tecnología hextech.</rasgo>
+    <campeones>
+      <campeon>Caitlyn</campeon>
+      <campeon>Vi</campeon>
+      <campeon>Jayce</campeon>
+    </campeones>
+  </region>
+  <region id="R06">
+    <nombre>Zaun</nombre>
+    <tipo>Ciudad subterránea</tipo>
+    <gobierno>Barones químicos</gobierno>
+    <rasgo>Ciudad bajo Piltover, contaminada por la química y llena de inventores sin límites.</rasgo>
+    <campeones>
+      <campeon>Jinx</campeon>
+      <campeon>Ekko</campeon>
+      <campeon>Viktor</campeon>
+    </campeones>
+  </region>
+  <region id="R07">
+    <nombre>Shurima</nombre>
+    <tipo>Imperio del desierto</tipo>
+    <gobierno>Emperador Ascendido</gobierno>
+    <rasgo>Antiguo imperio caído que ha vuelto a alzarse de la arena con su emperador.</rasgo>
+    <campeones>
+      <campeon>Azir</campeon>
+      <campeon>Nasus</campeon>
+      <campeon>Renekton</campeon>
+    </campeones>
+  </region>
+  <region id="R08">
+    <nombre>Targon</nombre>
+    <tipo>Montaña sagrada</tipo>
+    <gobierno>Solari y Lunari</gobierno>
+    <rasgo>Montaña que llega hasta las estrellas, donde los Aspectos eligen a sus portadores.</rasgo>
+    <campeones>
+      <campeon>Leona</campeon>
+      <campeon>Diana</campeon>
+      <campeon>Pantheon</campeon>
+    </campeones>
+  </region>
+  <region id="R09">
+    <nombre>Islas de la Sombra</nombre>
+    <tipo>Islas malditas</tipo>
+    <gobierno>El Rey Arruinado</gobierno>
+    <rasgo>Antiguas Islas Benditas, cubiertas por la Niebla Negra desde la Ruina.</rasgo>
+    <campeones>
+      <campeon>Thresh</campeon>
+      <campeon>Viego</campeon>
+      <campeon>Kalista</campeon>
+    </campeones>
+  </region>
+  <region id="R10">
+    <nombre>Aguas Estancadas</nombre>
+    <tipo>Ciudad portuaria</tipo>
+    <gobierno>Capitanes piratas</gobierno>
+    <rasgo>Puerto sin ley lleno de piratas, cazarrecompensas y monstruos marinos.</rasgo>
+    <campeones>
+      <campeon>Miss Fortune</campeon>
+      <campeon>Gangplank</campeon>
+      <campeon>Twisted Fate</campeon>
+    </campeones>
+  </region>
+  <region id="R11">
+    <nombre>Ixtal</nombre>
+    <tipo>Reino de la selva</tipo>
+    <gobierno>Élite de magos elementales</gobierno>
+    <rasgo>Reino aislado en la selva, maestro de la magia de los elementos.</rasgo>
+    <campeones>
+      <campeon>Qiyana</campeon>
+      <campeon>Nidalee</campeon>
+      <campeon>Milio</campeon>
+    </campeones>
+  </region>
+  <region id="R12">
+    <nombre>Ciudad de Bandle</nombre>
+    <tipo>Hogar de los yordles</tipo>
+    <gobierno>Ninguno</gobierno>
+    <rasgo>Lugar mágico entre planos al que solo los yordles saben llegar.</rasgo>
+    <campeones>
+      <campeon>Teemo</campeon>
+      <campeon>Tristana</campeon>
+      <campeon>Lulu</campeon>
+    </campeones>
+  </region>
+  <region id="R13">
+    <nombre>El Vacío</nombre>
+    <tipo>Dimensión exterior</tipo>
+    <gobierno>Los Observadores</gobierno>
+    <rasgo>Vacío de la nada cuyas criaturas solo quieren devorar Runaterra.</rasgo>
+    <campeones>
+      <campeon>Kha'Zix</campeon>
+      <campeon>Cho'Gath</campeon>
+      <campeon>Bel'Veth</campeon>
+    </campeones>
+  </region>
+</guia>
