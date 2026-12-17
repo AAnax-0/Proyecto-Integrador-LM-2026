@@ -200,3 +200,188 @@ footer p {
   color: var(--oro);
   font-weight: bold;
 }
+
+/* ---------- 4. Componentes: tabla, figuras, vídeo, preguntas y formulario ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  font-family: var(--fuente-titulos);
+  font-size: 1.1rem;
+  color: var(--oro);
+}
+
+th,
+td {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--borde);
+  text-align: left;
+}
+
+thead th,
+tfoot th,
+tfoot td {
+  background-color: var(--panel);
+  color: var(--oro-claro);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--fondo-claro);
+}
+
+tbody tr:hover {
+  background-color: #1e2328;
+}
+
+figure {
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+figure img,
+figure iframe {
+  border: 2px solid var(--borde);
+  border-radius: var(--radio);
+}
+
+figcaption {
+  margin-top: 0.4rem;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+video {
+  display: block;
+  margin: 1rem auto;
+  border: 2px solid var(--oro);
+  border-radius: var(--radio);
+}
+
+details {
+  margin: 0.6rem 0;
+  padding: 0.6rem 1rem;
+  background-color: var(--fondo-claro);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--oro-claro);
+}
+
+details[open] summary {
+  color: var(--oro);
+  margin-bottom: 0.5rem;
+}
+
+form {
+  padding: 1rem 0;
+}
+
+fieldset {
+  margin: 1rem 0;
+  padding: 1rem 1.5rem;
+  border: 1px solid var(--oro);
+  border-radius: var(--radio);
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-family: var(--fuente-titulos);
+  color: var(--oro);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+input[type="checkbox"] + label {
+  display: inline;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.4rem;
+  background-color: var(--fondo);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  font-family: inherit;
+}
+
+input[type="checkbox"],
+input[type="color"],
+input[type="range"] {
+  width: auto;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--azul);
+}
+
+input:invalid:not(:placeholder-shown) {
+  border-color: #e84057;
+}
+
+button {
+  padding: 0.6rem 1.4rem;
+  margin-right: 0.5rem;
+  background-color: var(--panel);
+  color: var(--oro-claro);
+  border: 2px solid var(--oro);
+  border-radius: var(--radio);
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+button:hover,
+button:focus {
+  background-color: var(--oro);
+  color: var(--fondo);
+}
+
+progress,
+meter {
+  width: 100%;
+  max-width: 400px;
+  height: 1.2rem;
+}
+
+/* ---------- 5. Pantallas pequeñas ---------- */
+@media (max-width: 700px) {
+  header {
+    position: static;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.8rem 1rem;
+  }
+
+  main,
+  aside {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
