@@ -385,3 +385,25 @@ meter {
     overflow-x: auto;
   }
 }
+
+/* ---------- 6. Efectos: desplazamiento suave y transiciones ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+nav a,
+button,
+article,
+details {
+  transition: all 0.3s ease;
+}
+
+article:hover {
+  border-color: var(--oro);
+  box-shadow: 0 0 12px rgba(200, 170, 110, 0.25);
+}
+
+::selection {
+  background-color: var(--oro);
+  color: var(--fondo);
+}
