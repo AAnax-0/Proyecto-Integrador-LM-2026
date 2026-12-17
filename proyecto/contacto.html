@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Guía de Runaterra - League of Legends</title>
+  <meta name="description" content="Únete a la Guía de Runaterra: regístrate, elige tu región y tu campeón favoritos y valora la guía del lore de League of Legends.">
+  <meta name="keywords" content="League of Legends, lore, Runaterra, contacto, registro, región favorita, campeón favorito">
+  <meta name="author" content="aanax-0">
+</head>
+<!-- Álvaro González Medina 17/12/2026 -->
+<body>
+  <!-- Cabecera: logo/nombre de la web y menú de navegación -->
+  <header>
+    <p><a href="index.html" title="Volver a la portada">Guía de Runaterra</a></p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="regiones.html">Regiones</a></li>
+        <li><a href="campeones.html">Campeones</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal: formulario de registro de invocadores -->
+  <main>
+    <h1>Únete a la guía</h1>
+    <p>Regístrate como <strong>invocador</strong> de la Guía de Runaterra: cuéntanos cuál es tu región y tu campeón favoritos y qué te parece la guía. Los campos marcados con * son obligatorios.</p>
+
+    <!-- Estado de la guía: cuánto lore está ya escrito y qué valoran los lectores -->
+    <section>
+      <h2>Estado de la guía</h2>
+      <article>
+        <h3>Avance de la guía</h3>
+        <p><label for="avance">Campeones ya presentados en la guía (39 de unos 170):</label>
+          <progress id="avance" value="39" max="170">39 de 170</progress></p>
+      </article>
+      <article>
+        <h3>Valoración de los lectores</h3>
+        <p><label for="valoracion-media">Nota media de la guía (4,2 sobre 5):</label>
+          <meter id="valoracion-media" value="4.2" min="0" max="5" low="2" high="4" optimum="5">4,2 de 5</meter></p>
+      </article>
+    </section>
+
+    <!-- Formulario de registro -->
+    <section>
+      <h2>Formulario de registro</h2>
+      <form action="#" method="post">
+
+        <!-- Datos del invocador -->
+        <fieldset>
+          <legend>Tus datos</legend>
+          <p>
+            <label for="nombre">Nombre de invocador *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej.: InvocadorDeDemacia" required minlength="3" maxlength="16">
+          </p>
+          <p>
+            <label for="riot-id">Riot ID *</label>
+            <input type="text" id="riot-id" name="riot-id" placeholder="Ej.: Garen#EUW" required pattern="[A-Za-z0-9 ]{3,16}#[A-Za-z0-9]{3,5}" title="Tu nombre de juego (3 a 16 letras o números), el símbolo # y tu etiqueta (3 a 5 letras o números). Ejemplo: Garen#EUW">
+          </p>
+          <p>
+            <label for="email">Correo electrónico *</label>
+            <input type="email" id="email" name="email" placeholder="invocador@ejemplo.com" required>
+          </p>
+          <p>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="600123456" pattern="[6789][0-9]{8}" title="Teléfono español de 9 cifras que empiece por 6, 7, 8 o 9">
+          </p>
+          <p>
+            <label for="nacimiento">Fecha de nacimiento *</label>
+            <input type="date" id="nacimiento" name="nacimiento" min="1950-01-01" max="2012-12-31" required>
+          </p>
+          <p>
+            <label for="web">Tu web o canal de lore</label>
+            <input type="url" id="web" name="web" placeholder="https://www.ejemplo.com">
+          </p>
+        </fieldset>
+
+        <!-- Gustos dentro del lore -->
+        <fieldset>
+          <legend>Tus preferencias en Runaterra</legend>
+          <p>
+            <label for="region">Región favorita *</label>
+            <select id="region" name="region" required>
+              <option value="">Elige una región</option>
+              <option>Demacia</option>
+              <option>Noxus</option>
+              <option>Jonia</option>
+              <option>Freljord</option>
+              <option>Piltover</option>
+              <option>Zaun</option>
+              <option>Shurima</option>
+              <option>Targon</option>
+              <option>Islas de la Sombra</option>
+              <option>Aguas Estancadas</option>
+              <option>Ixtal</option>
+              <option>Ciudad de Bandle</option>
+              <option>El Vacío</option>
+            </select>
+          </p>
+          <p>
+            <label for="campeon">Campeón favorito *</label>
+            <input type="text" id="campeon" name="campeon" list="lista-campeones" placeholder="Ej.: Jinx" required>
+            <datalist id="lista-campeones">
+              <option value="Garen"></option>
+              <option value="Lux"></option>
+              <option value="Darius"></option>
+              <option value="Yasuo"></option>
+              <option value="Ashe"></option>
+              <option value="Jinx"></option>
+              <option value="Azir"></option>
+              <option value="Thresh"></option>
+              <option value="Teemo"></option>
+              <option value="Kha'Zix"></option>
+            </datalist>
+          </p>
+          <p>
+            <label for="anios">Años leyendo el lore</label>
+            <input type="number" id="anios" name="anios" min="0" max="17" step="1" value="1">
+          </p>
+          <p>
+            <label for="color">Color de tu estandarte</label>
+            <input type="color" id="color" name="color" value="#c8aa6e">
+          </p>
+          <p>
+            <label for="hora">Hora a la que prefieres leer el lore</label>
+            <input type="time" id="hora" name="hora" min="08:00" max="23:59" step="900">
+          </p>
+        </fieldset>
+
+        <!-- Opinión sobre la guía -->
+        <fieldset>
+          <legend>Tu opinión</legend>
+          <p>
+            <label for="nota">¿Qué nota le pones a la guía? (0 a 10)</label>
+            <input type="range" id="nota" name="nota" min="0" max="10" step="1" value="5">
+          </p>
+          <p>
+            <label for="mensaje">Mensaje o sugerencia</label>
+            <textarea id="mensaje" name="mensaje" rows="5" cols="40" maxlength="500" placeholder="¿Qué campeón o región te gustaría ver en la guía?"></textarea>
+          </p>
+          <p>
+            <input type="checkbox" id="acepto" name="acepto" required>
+            <label for="acepto">Acepto que mis datos se usen solo para esta guía *</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Enviar registro</button>
+          <button type="reset">Borrar formulario</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Contenido secundario: por qué registrarse -->
+  <aside>
+    <h2>¿Por qué registrarte?</h2>
+    <p>Con tu región y tu campeón favoritos decidiremos qué partes del lore ampliar primero en la guía.</p>
+  </aside>
+
+  <!-- Pie de página: copyright, autor y firma -->
+  <footer>
+    <p>&copy; 2026 Álvaro González Medina</p>
+    <p>Proyecto del módulo Lenguajes de Marcas</p>
+    <p id="firma-aanax-0">© 2026 aanax-0</p>
+  </footer>
+</body>
+</html>
