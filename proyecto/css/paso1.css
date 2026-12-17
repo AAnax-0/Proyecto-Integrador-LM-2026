@@ -1,0 +1,102 @@
+/* ==========================================================
+   Guía de Runaterra · Hoja de estilos externa
+   Autor: aanax-0 · Lenguajes de Marcas 2026
+   ========================================================== */
+
+/* ---------- 1. Variables: paleta inspirada en el oro y el azul hextech ---------- */
+:root {
+  --fondo: #010a13;
+  --fondo-claro: #0a1428;
+  --panel: #0a323c;
+  --oro: #c8aa6e;
+  --oro-claro: #f0e6d2;
+  --texto: #e8e2d4;
+  --texto-suave: #a09b8c;
+  --azul: #0ac8b9;
+  --borde: #463714;
+  --radio: 6px;
+  --fuente-titulos: Georgia, "Times New Roman", serif;
+  --fuente-texto: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+/* ---------- 2. Estilos base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: var(--fuente-texto);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  color: var(--oro);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h2 {
+  font-size: 1.8rem;
+  border-bottom: 2px solid var(--borde);
+  padding-bottom: 0.3rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+  color: var(--oro-claro);
+}
+
+a {
+  color: var(--azul);
+}
+
+a:hover,
+a:focus {
+  color: var(--oro);
+}
+
+strong {
+  color: var(--oro-claro);
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding: 0.5rem 1.5rem;
+  border-left: 4px solid var(--oro);
+  background-color: var(--fondo-claro);
+  font-style: italic;
+}
+
+pre,
+code {
+  font-family: Consolas, "Courier New", monospace;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 1rem;
+  background-color: var(--fondo-claro);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  color: var(--oro-claro);
+}
