@@ -19,6 +19,7 @@
         <li><a href="regiones.html">Regiones</a></li>
         <li><a href="campeones.html">Campeones</a></li>
         <li><a href="historia.html">Historia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
   </header>
@@ -26,7 +27,10 @@
   <!-- Contenido principal de la portada -->
   <main>
     <h1>Guía de Runaterra</h1>
-    <img src="img/descarga.jpg" alt="Mapa de Runaterra, el mundo de League of Legends, con sus regiones" width="400">
+    <figure>
+      <img src="img/descarga.jpg" alt="Mapa de Runaterra, el mundo de League of Legends, con sus regiones" width="400">
+      <figcaption>Runaterra, el mundo en el que transcurre todo el lore de League of Legends.</figcaption>
+    </figure>
     <p>Aquí podrás explorar el mundo de <em>League of Legends</em>: conocer las <strong>regiones de Runaterra</strong>, los campeones que viven en cada una y la historia que los ha enfrentado durante siglos.</p>
 
     <!-- Sección sobre el juego y su universo -->
@@ -45,6 +49,20 @@
           <p>Además, el lore está repartido entre biografías, relatos, cómics y series como <em>Arcane</em>, así que merece la pena tenerlo bien organizado en un solo sitio. Por eso he creado esta guía.</p>
         </blockquote>
         <p>&mdash; Álvaro González Medina, autor de la guía</p>
+      </article>
+    </section>
+
+    <!-- Sección multimedia: vídeo de presentación de la guía -->
+    <section>
+      <h2>Vídeo de presentación</h2>
+      <article>
+        <h3>Bienvenido a Runaterra</h3>
+        <p>Un pequeño vídeo de bienvenida a la guía. Si tu navegador no reproduce un formato, usará el otro.</p>
+        <video controls width="640" poster="media/poster.jpg" preload="metadata">
+          <source src="media/runaterra.webm" type="video/webm">
+          <source src="media/runaterra.mp4" type="video/mp4">
+          Tu navegador no puede reproducir vídeo. <a href="media/runaterra.mp4">Descarga el vídeo</a>.
+        </video>
       </article>
     </section>
 
@@ -87,6 +105,27 @@ Ixtal               Reino de la selva      Élite de magos elementales   Qiyana
 Ciudad de Bandle    Hogar de los yordles   Ninguno                      Teemo
 El Vacío            Dimensión exterior     Los Observadores             Kha'Zix
 </pre>
+    </section>
+
+    <!-- Preguntas frecuentes sobre la guía y el lore -->
+    <section>
+      <h2>Preguntas frecuentes</h2>
+      <details open>
+        <summary>¿Necesito jugar a League of Legends para entender el lore?</summary>
+        <p>No. El lore se puede leer por separado en la web oficial del universo, en los relatos, en los cómics y en series como <em>Arcane</em>.</p>
+      </details>
+      <details>
+        <summary>¿Por qué región me recomiendas empezar?</summary>
+        <p>Por <strong>Demacia</strong> o <strong>Noxus</strong>: son vecinas y enemigas, así que al leer una entiendes la otra, y muchos campeones conocidos salen de ellas.</p>
+      </details>
+      <details>
+        <summary>¿Qué etiqueta HTML usa esta guía para las preguntas?</summary>
+        <p>Cada pregunta es un <code>&lt;details&gt;</code> y su título un <code>&lt;summary&gt;</code>; la primera lleva el atributo <code>open</code> para verse abierta.</p>
+      </details>
+      <details>
+        <summary>¿Habrá una parte sobre el competitivo?</summary>
+        <p>Sí. Más adelante la guía tendrá una sección dedicada a los torneos y equipos de League of Legends.</p>
+      </details>
     </section>
   </main>
 
