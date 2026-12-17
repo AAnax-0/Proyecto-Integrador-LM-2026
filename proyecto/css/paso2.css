@@ -100,3 +100,103 @@ pre {
   border-radius: var(--radio);
   color: var(--oro-claro);
 }
+
+/* ---------- 3. Maquetación: cabecera, menú, contenido, lateral y pie ---------- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 2rem;
+  background-color: var(--fondo-claro);
+  border-bottom: 2px solid var(--oro);
+}
+
+header > p {
+  margin: 0;
+}
+
+header > p a {
+  font-family: var(--fuente-titulos);
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--oro);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid transparent;
+  border-radius: var(--radio);
+  color: var(--oro-claro);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+}
+
+nav a:hover,
+nav a:focus {
+  border-color: var(--oro);
+  color: var(--oro);
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+section {
+  margin: 2.5rem 0;
+}
+
+article {
+  margin: 1rem 0;
+  padding: 1rem 1.5rem;
+  background-color: var(--fondo-claro);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+}
+
+aside {
+  max-width: 1000px;
+  margin: 1rem auto;
+  padding: 1rem 2rem;
+  background-color: var(--panel);
+  border-left: 4px solid var(--azul);
+}
+
+footer {
+  margin-top: 2rem;
+  padding: 1.5rem 2rem;
+  background-color: var(--fondo-claro);
+  border-top: 2px solid var(--oro);
+  color: var(--texto-suave);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0.2rem 0;
+}
+
+#firma-aanax-0 {
+  color: var(--oro);
+  font-weight: bold;
+}
