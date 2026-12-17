@@ -407,3 +407,35 @@ article:hover {
   background-color: var(--oro);
   color: var(--fondo);
 }
+
+/* ---------- 7. Impresión: fondo blanco y sin menú ---------- */
+@media print {
+  body {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  header,
+  nav,
+  video,
+  iframe,
+  form {
+    display: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  strong {
+    color: #000000;
+  }
+
+  article,
+  aside,
+  details,
+  pre {
+    background-color: #ffffff;
+    border: 1px solid #999999;
+    box-shadow: none;
+  }
+}
